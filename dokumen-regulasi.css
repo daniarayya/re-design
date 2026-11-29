@@ -209,43 +209,8 @@ header {
 
 .container-dokumen {
     max-width: 1100px;
-    margin: 40px auto;
+    margin: 50px auto;
     padding: 0 20px;
-}
-
-.search-bar-wrapper {
-    display: flex;
-    max-width: 900px;
-    margin: 0 auto 40px auto;
-    background: #ffffff;
-    border: 2px solid #0b1a3d;
-    border-radius: 30px;
-    overflow: hidden;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
-}
-
-.search-bar-wrapper input {
-    flex: 1;
-    min-width: 0;
-    padding: 12px 25px;
-    border: none;
-    outline: none;
-    font-size: 15px;
-}
-
-.search-bar-wrapper button {
-    background-color: #0b1a3d;
-    color: #ffffff;
-    border: none;
-    padding: 0 25px;
-    cursor: pointer;
-    font-size: 16px;
-    transition: background 0.3s;
-    flex-shrink: 0;
-}
-
-.search-bar-wrapper button:hover {
-    background-color: #1a2f5e;
 }
 
 .dokumen-layout {
