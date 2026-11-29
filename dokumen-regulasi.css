@@ -767,3 +767,107 @@ footer {
         width: 16px;
     }
 }
+
+/* ===== SAMAKAN HEADER, HERO, FOOTER DENGAN index.css ===== */
+
+/* Header / navbar (desktop) */
+header { box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05); }
+.nav-links a { display: inline-flex; align-items: center; gap: 6px; }
+.dropdown-menu a { display: block; width: 100%; }
+
+/* Hero (desktop) */
+.hero-header { height: 500px; }
+.hero-header-overlay {
+    background: linear-gradient(90deg,
+        rgba(255,255,255,0.95) 0%,
+        rgba(255,255,255,0.85) 40%,
+        rgba(255,255,255,0.1) 80%,
+        rgba(255,255,255,0) 100%);
+}
+.hero-header-content {
+    width: 100%;
+    max-width: 1300px;
+    margin: auto;
+    padding: 0 40px;
+}
+.hero-header-content h1 { font-size: 48px; line-height: 1.2; font-weight: 800; margin-bottom: 20px; }
+.hero-header-content p { max-width: 500px; font-size: 18px; line-height: 1.6; }
+
+/* Footer (desktop) */
+footer { padding: 30px 50px 15px; width: 100%; margin-top: 80px; }
+.footer-title { font-size: 14px; line-height: 1.4; letter-spacing: 0.5px; }
+.footer-bottom { max-width: 1200px; margin: 0 auto; }
+
+/* Tablet & HP (<=1024px) : hamburger */
+@media (max-width: 1024px) {
+    .navbar { position: relative; padding: 15px 30px; flex-wrap: wrap; gap: 0; }
+    .nav-toggle { display: block; margin-left: auto; padding: 8px; }
+    .nav-links {
+        display: none; position: absolute; top: 100%; left: 0; width: 100%;
+        background-color: #ffffff; flex-direction: column; align-items: stretch;
+        gap: 0; padding: 10px 20px; box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+        border-top: 1px solid #e5e7eb; z-index: 999;
+    }
+    .nav-links.show { display: flex; }
+    .nav-links li { width: 100%; }
+    .nav-links a { display: block; width: 100%; padding: 12px 30px; border-bottom: none; }
+    .nav-links a.active {
+        border-bottom: none; background-color: #e8f0fe;
+        border-left: 4px solid #0b1a3d; font-weight: 600;
+    }
+    .dropdown-menu {
+        position: static; display: none; width: 100%; min-width: 100%;
+        background-color: #f3f4f6; box-shadow: none; margin: 0; padding: 0;
+        opacity: 1; visibility: visible; transform: none; border-radius: 0;
+    }
+    .dropdown-menu.show { display: block; }
+    .dropdown-menu a { padding: 10px 65px; color: #0b1a3d !important; }
+    .dropdown-menu a:hover { background-color: #e5e7eb; }
+    .dropdown:hover .fa-chevron-down { transform: none; }
+}
+
+/* HP / tablet kecil (<=768px) */
+@media (max-width: 768px) {
+    .navbar { padding: 15px 20px; }
+    .nav-links a { padding: 12px 15px; }
+    .nav-links a.active { padding-left: 11px; }
+    .dropdown-menu a { padding: 10px 30px; }
+
+    .hero-header { height: 400px; }
+    .hero-header-content { padding: 0 20px; }
+    .hero-header-content h1 { font-size: 36px; }
+    .hero-header-content p { font-size: 16px; }
+
+    footer { padding: 20px; }
+    .footer-main { flex-direction: row; align-items: flex-start; justify-content: space-between; flex-wrap: wrap; gap: 20px; }
+    .footer-left { gap: 10px; }
+    .footer-logo { height: 45px; }
+    .footer-title { font-size: 13px; line-height: 1.4; }
+    .footer-right { gap: 10px; }
+    .social-item { font-size: 13px; gap: 10px; }
+    .social-item i { font-size: 18px; width: 20px; }
+    .footer-bottom { font-size: 12px; line-height: 1.6; }
+}
+
+/* HP kecil (<=480px) */
+@media (max-width: 480px) {
+    .navbar { padding: 12px 15px; }
+    .logo-img { height: 50px; }
+    .logo-text { font-size: 12px; }
+    .logo-text span { font-size: 11px; }
+
+    .hero-header { height: 350px; }
+    .hero-header-content { padding: 0 15px; }
+    .hero-header-content h1 { font-size: 28px; }
+    .hero-header-content p { font-size: 14px; }
+
+    footer { padding: 20px 15px 12px; }
+    .footer-main { gap: 15px; }
+    .footer-left { gap: 8px; }
+    .footer-logo { height: 38px; }
+    .footer-title { font-size: 11px; }
+    .social-item { font-size: 11px; gap: 6px; }
+    .social-item i { font-size: 15px; width: 18px; }
+    .footer-divider { margin: 15px auto 10px; }
+    .footer-bottom { font-size: 10px; }
+}
