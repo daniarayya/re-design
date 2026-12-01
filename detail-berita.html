@@ -8,67 +8,6 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <!-- Tetap panggil CSS eksternal kamu -->
     <link rel="stylesheet" href="detail-berita.css">    
-
-    <!-- CSS PAKSAAN UNTUK NAVBAR & FOOTER (Agar dijamin muncul) -->
-    <style>
-        /* Paksa tombol hamburger disembunyikan di desktop */
-        .nav-toggle { display: none; }
-        
-        /* Tampilan di HP / Tablet */
-        @media (max-width: 768px) {
-            /* Paksa tombol muncul */
-            .nav-toggle {
-                display: block !important;
-                background: none;
-                border: none;
-                font-size: 24px;
-                color: #0b1a3d;
-                cursor: pointer;
-                padding: 8px;
-                margin-left: auto;
-            }
-
-            /* Menu disembunyikan default */
-            .nav-links {
-                display: none !important;
-                flex-direction: column;
-                width: 100%;
-                margin-top: 15px;
-                background-color: #fff;
-                border-top: 1px solid #eee;
-                padding: 10px 0;
-            }
-            
-            /* Muncul saat di-klik */
-            .nav-links.show {
-                display: flex !important;
-            }
-            
-            .nav-links li { width: 100%; }
-            .nav-links a { display: block; width: 100%; padding: 12px 20px; }
-
-            /* Paksa footer sejajar kiri-kanan */
-            .footer-main {
-                display: flex !important;
-                flex-direction: row !important;
-                justify-content: space-between !important;
-                align-items: center !important;
-                flex-wrap: nowrap !important;
-            }
-            .footer-left {
-                flex-direction: row !important;
-                align-items: center !important;
-            }
-            .footer-logo { height: 40px; }
-            .footer-title { font-size: 11px; text-align: left; }
-            .footer-right {
-                flex-direction: column !important;
-                align-items: flex-end !important;
-            }
-            .social-item { font-size: 10px; }
-            .social-item i { font-size: 14px; }
-        }
-    </style>
 </head>
 <body>
     <!-- Header / Navbar -->

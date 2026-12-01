@@ -58,16 +58,16 @@
             <aside class="filter-sidebar">
                 <h2>Filter berdasarkan ...</h2>
                 <div class="filter-buttons">
-                    <button class="filter-btn btn-waktu active" onclick="pilihFilter(this)">
+                    <button class="filter-btn btn-waktu active" onclick="pilihFilter(this, 'semua')">
                         <i class="far fa-clock"></i> Waktu Perilisan
                     </button>
-                    <button class="filter-btn btn-lhkan" onclick="pilihFilter(this)">
+                    <button class="filter-btn btn-lhkan" onclick="pilihFilter(this, 'lhkan')">
                         <i class="fas fa-money-bill-wave"></i> Dokumen LHKAN
                     </button>
-                    <button class="filter-btn btn-reformasi" onclick="pilihFilter(this)">
+                    <button class="filter-btn btn-reformasi" onclick="pilihFilter(this, 'reformasi')">
                         <i class="fas fa-file-invoice"></i> Reformasi Berokrasi
                     </button>
-                    <button class="filter-btn btn-laporan" onclick="pilihFilter(this)">
+                    <button class="filter-btn btn-laporan" onclick="pilihFilter(this, 'lkpj')">
                         <i class="fas fa-clipboard-list"></i> Laporan LKPJ
                     </button>
                 </div>
@@ -78,96 +78,52 @@
                     <h2>Dokumen Publik</h2>
                     <div class="garis-navy"></div>
                     <div class="dokumen-list">
-                        <div class="dokumen-item">
+
+                        <div class="dokumen-item" data-kategori="reformasi" data-tahun="2026">
                             <div class="dokumen-info">
                                 <i class="far fa-file-pdf pdf-icon"></i>
                                 <div>
-                                    <h3>LHKAN Tahun 2026</h3>
-                                    <span><i class="fas fa-hdd"></i> 6,2 MB <i class="fas fa-tag"></i></span>
+                                    <h3>Reformasi Birokrasi Tahun 2026</h3>
+                                    <span><i class="fas fa-hdd"></i> 0,1 MB <i class="fas fa-tag"></i></span>
                                 </div>
                             </div>
                             <div class="dokumen-actions">
-                                <a href="#" title="Preview"><i class="far fa-eye"></i></a>
-                                <a href="#" title="Download"><i class="fas fa-download"></i></a>
+                                <a href="https://biropemotdaks.jatengprov.go.id/storage/dokumen/MqD90tXfxcsY1U8e2ZLhG0T047subVVRTpb8QQ0v.pdf" title="Preview"><i class="far fa-eye"></i></a>
+                            <!--    <a href="#" title="Download"><i class="fas fa-download"></i></a> -->
                             </div>
                         </div>
 
-                        <div class="dokumen-item">
+                        <div class="dokumen-item" data-kategori="lhkan" data-tahun="2025">
                             <div class="dokumen-info">
                                 <i class="far fa-file-pdf pdf-icon"></i>
                                 <div>
                                     <h3>LHKAN Tahun 2025</h3>
-                                    <span><i class="fas fa-hdd"></i> 4,3 MB <i class="fas fa-tag"></i></span>
+                                    <span><i class="fas fa-hdd"></i> 0,3 MB <i class="fas fa-tag"></i></span>
                                 </div>
                             </div>
                             <div class="dokumen-actions">
-                                <a href="#" title="Preview"><i class="far fa-eye"></i></a>
-                                <a href="#" title="Download"><i class="fas fa-download"></i></a>
+                                <a href="https://biropemotdaks.jatengprov.go.id/storage/dokumen/fMQwvSGqPbpH90WsmWVdCi3CpOkaqvQUKdc0u25C.pdf" title="Preview"><i class="far fa-eye"></i></a>
+                            <!--   <a href="" title="Download"><i class="fas fa-download"></i></a> -->
                             </div>
                         </div>
 
-                        <div class="dokumen-item">
-                            <div class="dokumen-info">
-                                <i class="far fa-file-pdf pdf-icon"></i>
-                                <div>
-                                    <h3>LHKAN Tahun 2024</h3>
-                                    <span><i class="fas fa-hdd"></i> 5,6 MB <i class="fas fa-tag"></i></span>
-                                </div>
-                            </div>
-                            <div class="dokumen-actions">
-                                <a href="#" title="Preview"><i class="far fa-eye"></i></a>
-                                <a href="#" title="Download"><i class="fas fa-download"></i></a>
-                            </div>
-                        </div>
-
-                        <div class="dokumen-item">
+                        <div class="dokumen-item" data-kategori="lkpj" data-tahun="2026">
                             <div class="dokumen-info">
                                 <i class="far fa-file-pdf pdf-icon"></i>
                                 <div>
                                     <h3>LKPJ Tahun 2026</h3>
-                                    <span><i class="fas fa-hdd"></i> 6,3 MB <i class="fas fa-tag"></i></span>
+                                    <span><i class="fas fa-hdd"></i> 1,2 MB <i class="fas fa-tag"></i></span>
                                 </div>
                             </div>
                             <div class="dokumen-actions">
-                                <a href="#" title="Preview"><i class="far fa-eye"></i></a>
-                                <a href="#" title="Download"><i class="fas fa-download"></i></a>
+                                <a href="https://biropemotdaks.jatengprov.go.id/storage/regulasi/itVYcTviv40rbLubg0md4VkrboQqyMevZElwo1RC.pdf" title="Preview"><i class="far fa-eye"></i></a>
+                            <!--    <a href="#" title="Download"><i class="fas fa-download"></i></a> -->
                             </div>
                         </div>
 
-                        <div class="dokumen-item">
-                            <div class="dokumen-info">
-                                <i class="far fa-file-pdf pdf-icon"></i>
-                                <div>
-                                    <h3>LKPJ Tahun 2024</h3>
-                                    <span><i class="fas fa-hdd"></i> 7,5 MB <i class="fas fa-tag"></i></span>
-                                </div>
-                            </div>
-                            <div class="dokumen-actions">
-                                <a href="#" title="Preview"><i class="far fa-eye"></i></a>
-                                <a href="#" title="Download"><i class="fas fa-download"></i></a>
-                            </div>
-                        </div>
-
-                        <div class="dokumen-item">
-                            <div class="dokumen-info">
-                                <i class="far fa-file-pdf pdf-icon"></i>
-                                <div>
-                                    <h3>LKPJ Tahun 2025</h3>
-                                    <span><i class="fas fa-hdd"></i> 2,3 MB <i class="fas fa-tag"></i></span>
-                                </div>
-                            </div>
-                            <div class="dokumen-actions">
-                                <a href="#" title="Preview"><i class="far fa-eye"></i></a>
-                                <a href="#" title="Download"><i class="fas fa-download"></i></a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="pagination">
-                        <a href="#" class="active">1</a>
-                        <a href="#">2</a>
-                        <a href="#">3</a>
-                        <a href="#" class="page-arrow">&gt;</a>
+                        <p id="dokumenKosong" style="display:none; text-align:center; color:#64748b; padding:20px;">
+                            Tidak ada dokumen yang sesuai
+                        </p>
                     </div>
                 </div>
             </section>
@@ -242,11 +198,33 @@
             window.addEventListener('click', (e) => {
                 if (!e.target.closest('.dropdown') && dropdownMenu.classList.contains('show')) setDropdown(false);
             });
+
+            urutkanTahun();
         });
 
-        function pilihFilter(button) {
+        function urutkanTahun() {
+            const list = document.querySelector('.dokumen-list');
+            const kosong = document.getElementById('dokumenKosong');
+            const items = Array.from(list.querySelectorAll('.dokumen-item'));
+
+            items
+                .sort((a, b) => Number(b.dataset.tahun) - Number(a.dataset.tahun))
+                .forEach(item => list.insertBefore(item, kosong));
+        }
+
+        function pilihFilter(button, kategori) {
             document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
             button.classList.add('active');
+
+            urutkanTahun();
+
+            let ada = 0;
+            document.querySelectorAll('.dokumen-item').forEach(item => {
+                const cocok = kategori === 'semua' || item.dataset.kategori === kategori;
+                item.style.display = cocok ? 'flex' : 'none';
+                if (cocok) ada++;
+            });
+            document.getElementById('dokumenKosong').style.display = ada ? 'none' : 'block';
         }
     </script>
 </body>
