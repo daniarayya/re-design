@@ -319,6 +319,20 @@ header {
     margin-top: auto;
 }
 
+.berita-tanggal {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.populer-view {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-left: auto;
+}
+
 .btn-selengkapnya {
     display: inline-block;
     background-color: #3b8af2;
