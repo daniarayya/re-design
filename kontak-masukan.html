@@ -61,7 +61,7 @@
 
         <div class="kontainer-form">
             <h2>Kontak Form Pintar</h2>
-            <form action="#" method="POST">
+            <form id="kontakForm" action="#" method="POST">
                 <div class="form-kotak">
                     <label for="name">Nama:<span class="required">*</span></label>
                     <input type="text" id="name" placeholder="Masukkan nama anda.." required>
@@ -121,6 +121,8 @@
             const layananBtn = document.getElementById('layananBtn');
             const dropdownMenu = document.getElementById('dropdownMenu');
             const canHover = window.matchMedia('(hover: hover) and (pointer: fine)');
+            const contactForm = document.getElementById('kontakForm');
+            const submitBtn = contactForm.querySelector('.form-tombol');
 
             function setDropdown(open) {
                 dropdownMenu.classList.toggle('show', open);
@@ -150,6 +152,32 @@
             });
             window.addEventListener('click', (e) => {
                 if (!e.target.closest('.dropdown') && dropdownMenu.classList.contains('show')) setDropdown(false);
+            });
+
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault(); // Mencegah reload halaman
+
+                // Status 1: Sedang memproses (Visibility of System Status)
+                const originalText = submitBtn.textContent;
+                submitBtn.disabled = true;
+                submitBtn.textContent = 'Mengirim...';
+                submitBtn.style.opacity = '0.7';
+
+                // Simulasi jeda jaringan (1.5 detik)
+                setTimeout(() => {
+                    // Status 2: Berhasil terkirim
+                    submitBtn.textContent = 'Pesan Terkirim';
+                    submitBtn.style.backgroundColor = '#28a745';
+                    submitBtn.style.opacity = '1';
+                    contactForm.reset();
+
+                    // Kembalikan tombol ke keadaan semula setelah 3 detik
+                    setTimeout(() => {
+                        submitBtn.disabled = false;
+                        submitBtn.textContent = originalText;
+                        submitBtn.style.backgroundColor = '';
+                    }, 3000);
+                }, 200);
             });
         });
     </script>
