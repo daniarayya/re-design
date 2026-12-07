@@ -514,13 +514,31 @@
                     }
                 }
             });
-            // Hamburger Navbar
+            // ===== NAVBAR TOGGLE (HAMBURGER) =====
             const navToggle = document.getElementById('navToggle');
             const navLinks = document.getElementById('navLinks');
 
             navToggle.addEventListener('click', function() {
-            navLinks.classList.toggle('show');
+                navLinks.classList.toggle('show');
+                const isOpen = navLinks.classList.contains('show');
+                navToggle.setAttribute('aria-expanded', isOpen);
+                // Ganti ikon bars <-> xmark
+                navToggle.innerHTML = isOpen 
+                    ? '<i class="fas fa-xmark"></i>' 
+                    : '<i class="fas fa-bars"></i>';
             });
+
+            // Tutup menu saat link diklik (kecuali tombol dropdown)
+            navLinks.querySelectorAll('a').forEach(function(link) {
+                link.addEventListener('click', function() {
+                    if (window.innerWidth <= 768 && !link.closest('.dropdown')) {
+                        navLinks.classList.remove('show');
+                        navToggle.setAttribute('aria-expanded', 'false');
+                        navToggle.innerHTML = '<i class="fas fa-bars"></i>';
+                    }
+                });
+            });
+
         });
     </script>
 
